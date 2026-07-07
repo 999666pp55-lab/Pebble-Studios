@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PebblePedia</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fdfdfd;
+      color: #333;
+      line-height: 1.6;
+      margin: 40px;
+    }
+    h1, h2 {
+      color: #444;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    ul {
+      margin-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>PebblePedia</h1>
+
+  <div class="section">
+    <h2>Overview</h2>
+    <p><strong>Pebble+ Studios</strong> is a fictional multimedia collective centered around the character <strong>Pebble</strong>, 
+    a chaotic entity who thrives on randomness, lore drops, and episodic humor. The studio produces a wide range of content, 
+    from surreal specials to structured skill-based shows, often blending retro technology aesthetics with absurd storytelling.</p>
+  </div>
+
+  <div class="section">
+    <h2>History</h2>
+    <ul>
+      <li>Founded as a creative outlet for Pebble’s chaotic adventures.</li>
+      <li>Expanded into multiple divisions, including Chaos Specials, Skill Series, and Lore Arcs.</li>
+      <li>Known for sudden cast changes, such as the removal of <strong>Rumble</strong> for undisclosed reasons.</li>
+      <li>Developed a cult following through Twitch streams, Discord communities, and experimental video releases.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Divisions</h2>
+    <ul>
+      <li><strong>Chaos Specials</strong> — Unpredictable episodes featuring anomalies, VHS meltdowns, and snack-based disasters.</li>
+      <li><strong>Skill Series</strong> — Instructional shows like <em>Cooking With Pebble™️</em> and <em>Editing With Pebble™️</em>.</li>
+      <li><strong>Lore Arcs</strong> — Deep dives into Pebble’s universe, exploring timelines, warehouses, and cosmic anomalies.</li>
+      <li><strong>Community Chaos</strong> — Fan-driven events, Discord chaos, and collaborative storytelling.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Platforms</h2>
+    <ul>
+      <li><strong>Twitch</strong> — Live streams and interactive chaos.</li>
+      <li><strong>TikTok</strong> — Short clips and teaser chaos.</li>
+      <li><strong>Discord</strong> — Announcements, lore drops, and fan interaction.</li>
+      <li><strong>Website Hub</strong> — Planned as a central archive for Pebble+ Studios content, announcements, and lore.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Legacy</h2>
+    <p>Pebble+ Studios is recognized for its ability to turn randomness into structured entertainment. 
+    Its canon continues to evolve, with mysteries like Rumble’s disappearance and Pebble’s expanding warehouse lore fueling fan theories and creative spin-offs.</p>
+  </div>
+</body>
+</html>
